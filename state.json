@@ -44,29 +44,7 @@
         "label": "Mydealz"
       }
     ],
-    "deals": [
-      {
-        "expired": true,
-        "id": "/deals/midea-portasplit-35kw-bei-obi-2883356",
-        "price": null,
-        "title": "Midea PortaSplit 3.5kw bei OBI",
-        "url": "https://www.mydealz.de/deals/midea-portasplit-35kw-bei-obi-2883356"
-      },
-      {
-        "expired": true,
-        "id": "/deals/midea-portasplit-e-12k-mobile-split-klimaanlage-12000-btu-a-heizfunktion-2883107",
-        "price": null,
-        "title": "Midea PortaSplit-E 12K | mobile Split-Klimaanlage, 12.000 BTU, A++, Heizfunktion",
-        "url": "https://www.mydealz.de/deals/midea-portasplit-e-12k-mobile-split-klimaanlage-12000-btu-a-heizfunktion-2883107"
-      },
-      {
-        "expired": true,
-        "id": "/deals/midea-portasplit-12000btu-2872600",
-        "price": null,
-        "title": "Midea Portasplit 12000BTU",
-        "url": "https://www.mydealz.de/deals/midea-portasplit-12000btu-2872600"
-      }
-    ],
+    "deals": [],
     "primary_url": "https://shop.tado.com/products/midea-portasplit-mobile-split-air-conditioner-3-5-kw",
     "sellers": 0,
     "sources": {
